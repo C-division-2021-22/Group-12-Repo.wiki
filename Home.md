@@ -1,5 +1,5 @@
-#     **INTRODUCTION TO TEAM 12**
-
+#     **INTRODUCTION TO GROUP 12**
+## GROUP MENTOR : Prof.RAKHEE KALLIMANI
 |SR.NO|NAME|BRANCH|HOBBIES|PLACE|PHOTO|
 |-----|----|------|-------|-------|-----|
 |1.|Aniket.N.Shetti|Electonics and Communication|Football,Reading books|Belagavi|<img src="https://user-images.githubusercontent.com/105492949/168544416-1e107e10-7783-47f6-9dd9-7c33ac45b9ee.jpg" width="100" height="100">|
