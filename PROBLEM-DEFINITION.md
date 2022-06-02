@@ -11,3 +11,11 @@
 |8.|Machine should be portable or fixed?|Portable|Objective|
 |9.|We should seperate the particular elements or collect it in the same container|Saperate if possible|function|
 |10.|What should be weight of the machine?|Around 1-1.5kg|Constraint|
+|11.|What is budget?|3000 INR|Constraint|
+|12.|Do you want tyres for machine?|No|Function|
+|13.|Should the dust be collected in plastic bag orcontainer?|Container|Function|
+|14.|What should be the size of the container?|2ft|Constraint|
+|15.|Should it have any sensor to detect the dust?|Yes|Function|
+|16.|Should it beep a sound when the container gets filled?|Yes|Function|
+|17.|Machine should work on power supply or battery?|Battery|Objective|
+|18.|Do you want any holders for the machine?|Yes|Function|
