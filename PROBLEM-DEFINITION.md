@@ -10,7 +10,7 @@
 |7.|Body should be metallic or plastic?|Metallic|Objective|
 |8.|Machine should be portable or fixed?|Portable|Objective|
 |9.|We should seperate the particular elements or collect it in the same container|Saperate if possible|function|
-|10.|What should be weight of the machine?|Around 1-1.5kg|Constraint|
+|10.|What should be weight of the machine?|Around 2-3kg|Constraint|
 |11.|What is budget?|3000 INR|Constraint|
 |12.|Do you want tyres for machine?|No|Function|
 |13.|Should the dust be collected in plastic bag orcontainer?|Container|Function|
