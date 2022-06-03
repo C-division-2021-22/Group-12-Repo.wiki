@@ -1,3 +1,6 @@
+#  Need Statement:
+A foundry owner wants machine, to collect the iron fillings left out after a job is completed on the shop floor
+
 # Question and Answer
 |Sr no.|Questions|Answer|Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
