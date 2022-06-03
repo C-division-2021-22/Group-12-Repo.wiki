@@ -1,7 +1,7 @@
 ## Scrum meeting 1:
 |sr no.|topic|photos|
 |------|-----|------|
-|1.|Morphological chart and concept design|![11](https://user-images.githubusercontent.com/105492949/171675672-8b0de470-3ac4-4e0d-aa55-46790d17ba99.png)|
+|1.|Discussion of concept design|![11](https://user-images.githubusercontent.com/105492949/171675672-8b0de470-3ac4-4e0d-aa55-46790d17ba99.png)|
 
 ## Scrum meeting 2:
 |sr no.|topic|photos|
