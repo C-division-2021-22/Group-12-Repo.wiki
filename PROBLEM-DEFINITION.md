@@ -33,7 +33,7 @@ A foundry owner wants machine, to collect the iron fillings left out after a job
 |4.|The machine should be portable|
 |5.|Machine should work on battery|
 
-# Problem Definition 
+# Problem Definition 1.2
 Design a semi-automatic foundry dust collector machine which is able to collect both ferrous and non ferrous metals of the dust, which is portable and user friendly in cleaning the foundry dust.
 
 
