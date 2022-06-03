@@ -49,6 +49,10 @@ Design a semi-automatic foundry dust collector machine which is able to collect 
 |7.|Machine should have holder|
 |8.|The dust should be collected in the container|
 
+#Problem definition 1.3
+Design a semi-automatic foundry dust collector machine which is able to collect both ferrous and non ferrous metals of the dust, which is portable and user friendly in cleaning the foundry dust.The machine should have a holder for easy handling with a sensor to detect the dust and even it should beep a sound when the container gets filled.The machine should work on Li battery and also have tyres at the base.
+
+
 # 1.4 Identifying the design constraints
 |S.NO|CONSTRAINTS|
 |----|-----------|
@@ -58,5 +62,6 @@ Design a semi-automatic foundry dust collector machine which is able to collect 
 |4.|The budget is 3000 INR|
 |5.|The size of the container must be 2ft|
 
-# 1.4
+# Problen definition 
+Design a semi-automatic foundry dust collector machine which is able to collect both ferrous and non ferrous metals of the dust, which is portable and user friendly in cleaning the foundry dust.
 
