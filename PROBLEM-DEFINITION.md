@@ -49,12 +49,14 @@ Design a semi-automatic foundry dust collector machine which is able to collect 
 |7.|Machine should have holder|
 |8.|The dust should be collected in the container|
 
-# Identifying the design constraints
+# 1.4 Identifying the design constraints
 |S.NO|CONSTRAINTS|
 |----|-----------|
 |1.|The machine size should be small and compact|
-|2.|The baterry should backup atleast 4-5 hours|
+|2.|The battery should backup atleast 4-5 hours|
 |3.|The weight should be around 2-3 kgs|
 |4.|The budget is 3000 INR|
 |5.|The size of the container must be 2ft|
+
+# 1.4
 
