@@ -1,11 +1,11 @@
-# 
-### VIDEO LINK :- 
+#CLEANLINESS PROBLEM IN THE FOUNDRY.
+ VIDEO LINK :- 
 
 1. https://user-images.githubusercontent.com/105492871/171839801-e91bf4e5-0313-4e62-b29c-1a94784066d2.mp4
 
 2. https://user-images.githubusercontent.com/105492871/171839898-f37a6180-c614-4b28-aac0-608da2d88ac6.mp4
 
-3.
+The iron fillings were getting stuck in to the parts of the machine. Collecting those iron fillings was biggest problem for the foundry people. 
 
 
 
