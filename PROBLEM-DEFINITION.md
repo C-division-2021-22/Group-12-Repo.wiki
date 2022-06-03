@@ -1,3 +1,15 @@
+# 
+### VIDEO LINK :- 
+
+1. https://user-images.githubusercontent.com/105492871/171839801-e91bf4e5-0313-4e62-b29c-1a94784066d2.mp4
+
+2. https://user-images.githubusercontent.com/105492871/171839898-f37a6180-c614-4b28-aac0-608da2d88ac6.mp4
+
+3.
+
+
+
+
 #  Need Statement:
 A foundry owner wants machine, to collect the iron fillings left out after a job is completed on the shop floor
 
@@ -62,7 +74,7 @@ Design a semi-automatic foundry dust collector machine which is able to collect 
 |4.|The budget is 3000 INR|
 |5.|The size of the machine must be 2ft|
 
-# Final Problem definition 
+# Final Problem Definition 
 Design a semi-automatic foundry dust collector machine which is able to collect both ferrous and non ferrous metals of the dust, which is portable and user friendly in cleaning the foundry dust.The machine should have a holder for easy handling with a sensor to detect the dust and even it should beep a sound when the container gets filled.The machine should work on Li battery and also have tyres at the base.The machine battery should backup 4-5 hours atleast with being small and compact.The size of the machine must be 2ft with the weight of 2-3kgs, by handling the budget of 3000 INR.
 
 
