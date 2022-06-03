@@ -15,7 +15,7 @@ A foundry owner wants machine, to collect the iron fillings left out after a job
 |9.|We should separate the particular elements or collect it in the same container|Separate if possible|Function|
 |10.|What should be weight of the machine?|Around 2-3kg|Constraint|
 |11.|What is budget?|3000 INR|Constraint|
-|12.|Do you want tyres for machine?|No|Function|
+|12.|Do you want tyres for machine?|yes|Function|
 |13.|Should the dust be collected in plastic bag or container?|Container|Function|
 |14.|What should be the size of the container?|2ft|Constraint|
 |15.|Should it have any sensor to detect the dust?|Yes|Function|
@@ -27,7 +27,7 @@ A foundry owner wants machine, to collect the iron fillings left out after a job
 # 1.2 Identifying the design objectives
 |S.NO|OBJECTIVES|
 |----|----------|
-|1.|The machine should collect all the dust particles|
+|1.|The machine should collect the dust particles|
 |2.|It should clean the area manually|
 |3.|The body should be metallic|
 |4.|The machine should be portable|
@@ -39,11 +39,21 @@ A foundry owner wants machine, to collect the iron fillings left out after a job
 |----|---------|
 |1.|The machine should collect all types of dust|
 |2.|It should separate all the materials|
-|3.|It should not have tyres|
+|3.|It should have tyres|
 |4.|The machine should use lithium battery only|
 |5.|It should have sensor to detect the dust|
 |6.|It should beep a sound when the container gets filled|
 |7.|Machine should have holder|
+|8.|The dust should be collected in the container|
+
+# Identifying the design constraints
+|S.NO|CONSTRAINTS|
+|----|-----------|
+|1.|The machine size should be small and compact|
+|2.|The baterry should backup atleast 4-5 hours|
+|3.|The weight should be around 2-3 kgs|
+|4.|The budget is 3000 INR|
+|5.|The size of the container must be 2ft|
 
 # Problem Definition 
 Design a semi-automatic foundry dust collector machine which is able to collect both ferrous and non ferrous metals of the dust, which is portable and user friendly in cleaning the foundry dust.
