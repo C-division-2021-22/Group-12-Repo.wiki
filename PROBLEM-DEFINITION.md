@@ -22,3 +22,5 @@ A foundry owner wants machine, to collect the iron fillings left out after a job
 |16.|Should it beep a sound when the container gets filled?|Yes|Function|
 |17.|Machine should work on power supply or battery?|Battery|Objective|
 |18.|Do you want any holders for the machine?|Yes|Function|
+
+# Problem Definition 
