@@ -10,5 +10,5 @@
 |6||IT SHOULD BE PORTABLE|
 
 # Activity 2
-![function tree](https://user-images.githubusercontent.com/105492871/171814492-7aa7dc08-906a-4150-8557-3e91a9090095.jpg)
+![funtion tree 1](https://user-images.githubusercontent.com/105492949/172121366-b7f4a9d8-aef1-4121-a242-279022b3feed.jpg)
 
