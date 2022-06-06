@@ -1,4 +1,5 @@
 # Activity 1
+## Establishment of functions
 
 |sl.no|FUNCTIONS FROM USERS PERSPECTIVE|FUNCTIONS FROM DESIGNERS PERSPECTIVE|
 |-----|--------------------------------|------------------------------------|
@@ -9,6 +10,23 @@
 |5||SEPARATING DIFFERENT MATERIALS|
 |6||IT SHOULD BE PORTABLE|
 
+
+***
+
+
 # Activity 2
+## Function Tree
 ![funtion tree 1](https://user-images.githubusercontent.com/105492949/172121366-b7f4a9d8-aef1-4121-a242-279022b3feed.jpg)
 
+
+
+***
+
+
+
+# Activity 3
+## Function Clustering
+![clustering](https://user-images.githubusercontent.com/105492871/172122259-51d4f476-7ee2-4f70-bede-31513ec9af0d.jpg)
+
+
+***
