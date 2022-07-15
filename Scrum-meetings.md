@@ -10,6 +10,10 @@
 |3.|LOCATION:Onkar Bearing Co.(Industrial Estate Udyambag Belgavi)|![22](https://user-images.githubusercontent.com/105492949/171675144-ba0f336a-255a-4547-a826-e6eb4a300e4f.png)![3](https://user-images.githubusercontent.com/105492949/171675216-2826e528-a34f-4f02-a9bd-3a7b592fe37d.png)|
 
 ## Scrum meeting 3:
+OBJECTIVE:
+OUTCOME:
 |sr no.|topic|photos|
 |------|-----|------|
-||||
+|1||
+![aaa9b6e8fd2-9a99-4213-9184-d9dd809100fc](https://user-images.githubusercontent.com/105492949/179186201-93908f17-de38-4877-8651-5fb6ec3c10e5.png)
+|
