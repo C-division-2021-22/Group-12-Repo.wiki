@@ -14,4 +14,4 @@ OBJECTIVE:
 OUTCOME:
 |sr no.|topic|photos|
 |------|-----|------|
-|1||![aaa9b6e8fd2-9a99-4213-9184-d9dd809100fc](https://user-images.githubusercontent.com/105492949/179186201-93908f17-de38-4877-8651-5fb6ec3c10e5.png)|
+|1|discusing about components used in project |![aaa9b6e8fd2-9a99-4213-9184-d9dd809100fc](https://user-images.githubusercontent.com/105492949/179186201-93908f17-de38-4877-8651-5fb6ec3c10e5.png)|
